@@ -62,6 +62,9 @@ The project includes the following datasets:
 
 ## 📈 Dashboard Features
 
+### Hospital Performance Dashboard
+<img width="3075" height="1763" alt="inventory   funding analytics dashboard page1" src="https://github.com/Niranjan613/Healthcare-Hospital-Analytics-Project/blob/2cdd255baa74080fa5fba2f87f468851a6ac2af1/Healthcare_Hospital_Dashboard.png"/>
+
 - Hospital Performance KPI Cards
 - Monthly Revenue vs Collected Trend
 - Revenue by Payer
