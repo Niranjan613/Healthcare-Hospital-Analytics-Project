@@ -1,5 +1,3 @@
-# Healthcare-Hospital-Analytics-Project
-End-to-end Healthcare Hospital Analytics project using SQL, Excel, Power Query, and Power BI to analyze hospital revenue, patient visits, admissions, bed occupancy, readmissions, patient satisfaction, and insurance claim denials across 4 branches and 10 departments (FY 2025).
 # 🏥 Healthcare (Hospital) Analytics Project
 
 ### End-to-End Data Analytics | SQL | Power BI | Excel
@@ -30,21 +28,10 @@ The objective is to create a centralized analytical dashboard to monitor patient
 - DAX – KPI Calculations
 - Data Modelling – Star Schema
 
-## 📊 Key Performance Indicators (KPIs)
+### Data Modeling Star Schema
+<img width="3075" height="1763" alt="inventory   funding analytics dashboard page1" src="https://github.com/Niranjan613/Healthcare-Hospital-Analytics-Project/blob/69e3460113ea2be3d3647378e99d1f747cd52ae3/Data%20Modeling%20png.png" />
 
-| KPI | Result |
-|---|---:|
-| Total Revenue | ₹293.2M |
-| Total Patients | 3,882 |
-| Total Visits | 15,000 |
-| Total Admissions | 3,471 |
-| Average Length of Stay | 4.36 Days |
-| Bed Occupancy | 80.1% |
-| 30-Day Readmission | 9.48% |
-| Patient Satisfaction | 3.88 / 5 |
-| Claim Denial | 8.6% |
 
-*Figures represent the synthetic portfolio dashboard reference.*
 
 ## 📁 Dataset Description
 
