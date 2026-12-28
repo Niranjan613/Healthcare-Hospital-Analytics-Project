@@ -83,9 +83,18 @@ The project includes the following datasets:
 
 All datasets used in this portfolio project are synthetically generated for educational and demonstration purposes. No real patient or hospital information is included.
 
-## 👨‍💻 Author
 
-**Niranjan Rathod**
+## 🚀 How to view the project
+1. Download the IFS_Dashboard_Project.pbix file from this repository.
+2. Open it using Power BI Desktop.
 
-Data Analyst | SQL | Power BI | Excel
+
+## 👤 Author & Contact
+
+* **Developer:** Niranjan Rathod
+* **Role:** Data Analyst / Power BI Developer
+* **GitHub:** [[your-github-username](https://github.com/your-github-username)](https://github.com/Niranjan613/Healthcare-Hospital-Analytics-Project)
+* **LinkedIn:** [[your-linkedin-profile](https://linkedin.com/in/your-linkedin-profile)](https://www.linkedin.com/in/niranjan-rathod?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+
+https://github.com/Niranjan613/Healthcare-Hospital-Analytics-Project
 
