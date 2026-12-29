@@ -99,5 +99,3 @@ All datasets used in this portfolio project are synthetically generated for educ
 * **GitHub:** [[your-github-username](https://github.com/your-github-username)](https://github.com/Niranjan613/Healthcare-Hospital-Analytics-Project)
 * **LinkedIn:** [[your-linkedin-profile](https://linkedin.com/in/your-linkedin-profile)](https://www.linkedin.com/in/niranjan-rathod?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
-https://github.com/Niranjan613/Healthcare-Hospital-Analytics-Project
-
