@@ -88,7 +88,7 @@ All datasets used in this portfolio project are synthetically generated for educ
 
 
 ## 🚀 How to view the project
-1. Download the IFS_Dashboard_Project.pbix file from this repository.
+1. Download the Healthcare_Dashboard.pbix file from this repository.
 2. Open it using Power BI Desktop.
 
 
